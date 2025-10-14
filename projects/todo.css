@@ -1,0 +1,47 @@
+:root {
+  font-family: system-ui, sans-serif;
+}
+.wrap {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+}
+button {
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+}
+li.done {
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+.muted {
+  background: #eee;
+  border: 1px solid #ddd;
+}
+.back {
+  margin-top: 2rem;
+}

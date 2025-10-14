@@ -52,10 +52,16 @@ section {
   text-decoration: none;
   border-radius: 6px;
   transition: background 0.2s;
+  max-width: 640px;
+  margin: auto;
+  padding: 1rem;
 }
 
 .project-card a:hover {
   background: #444;
+  max-width: 640px;
+  margin: auto;
+  padding: 1rem;
 }
 
 .project-image {

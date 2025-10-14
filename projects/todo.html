@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-do Liste</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>To-do Liste</h1>
+      <form id="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Skriv en oppgave…"
+          required
+        />
+        <button type="submit">Legg til</button>
+      </form>
+
+      <ul id="todo-list" aria-live="polite"></ul>
+      <button id="clear" class="muted">Tøm alt</button>
+
+      <p class="back"><a href="../index.html">← Tilbake til porteføljen</a></p>
+    </main>
+    <script src="todo.js"></script>
+  </body>
+</html>
